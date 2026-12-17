@@ -44,7 +44,7 @@ p{margin:0}
 /* первый экран */
 .hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:end}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 28px;margin-top:36px}
 .facts div{font-size:14px;color:var(--mute)}
 .facts b{display:block;font:800 32px/1 "Inter Tight",sans-serif;color:var(--ink);margin-bottom:6px;letter-spacing:-.02em}
 /* доска результатов */
@@ -72,6 +72,21 @@ p{margin:0}
 .big span{font-size:14px;color:var(--mute)}
 .case ul{margin:0;padding-left:18px;color:var(--mute)}
 .case li+li{margin-top:6px}
+.case h3{margin-top:10px}
+.now{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;font-size:13px;font-weight:600;border:1px solid var(--rule);border-radius:999px;padding:4px 12px;margin-bottom:12px}
+.now::before{content:"";width:8px;height:8px;border-radius:50%;background:#1f9d4d}
+.camp{margin-top:22px;padding-top:18px;border-top:1px solid var(--rule)}
+.camp h4{margin:0 0 14px;font:600 15px/1.3 Inter,sans-serif}
+.camp .big{margin:0 0 16px;padding:0;border:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.camp .big b{font-size:clamp(26px,3vw,34px);white-space:nowrap}
+.camp figure{margin:0}
+.camp img{width:100%;height:auto;border:1px solid var(--rule);border-radius:12px}
+.camp figcaption{font-size:13px;color:var(--mute);margin-top:6px}
+.point{margin-top:18px;font-weight:600}
+.brand.plain{min-height:0}
+.brand span:empty{display:none}
+.ctas .btn{padding:0 14px}
+.brand.plain:hover{border-color:var(--rule);transform:none}
 /* цены */
 .prices{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:40px}
 .price{border:1px solid var(--rule);border-radius:18px;padding:26px 22px;display:flex;flex-direction:column;gap:14px}
@@ -149,56 +164,57 @@ footer .logo{height:20px}
         <a class="btn ghost" href="#prices">Смотреть цены</a>
       </div>
       <div class="facts">
-        <div><b>21</b>бренд в портфолио</div>
-        <div><b>2</b>города: Алматы и Астана</div>
-        <div><b>24/7</b>ИИ-администратор на связи</div>
+        <div><b class="nw">710+</b>обращений с рекламы у действующих клиентов</div>
+        <div><b class="nw">187 000+</b>охват рекламных кампаний</div>
+        <div><b class="nw">$0,50</b>лучшая цена за обращение</div>
+        <div><b>33</b>проекта в портфолио</div>
       </div>
     </div>
-    <div class="board" aria-label="Результаты рекламы за первый месяц">
-      <div class="board-h"><h3>Первый месяц работы</h3><span>данные рекламного кабинета Meta</span></div>
+    <div class="board" aria-label="Результаты рекламы действующих клиентов">
+      <div class="board-h"><h3>Работаем сейчас</h3><span>данные рекламного кабинета Meta</span></div>
       <div id="board"></div>
-      <p class="foot">Рекламный бюджет оплачивает клиент, он указан полностью.</p>
+      <p class="foot">Рекламный бюджет клиент оплачивает напрямую в Meta.</p>
     </div>
   </div>
 </section>
 
 <section class="band" id="results">
   <div class="wrap">
-    <h2>Результаты наших клиентов за 1 месяц</h2>
-    <p class="lead">Два проекта, где мы делаем всё сами: от контента и рекламы до обработки заявок. Цифры из рекламного кабинета Meta.</p>
+    <h2>Кейсы действующих клиентов</h2>
+    <p class="lead">Четыре проекта, которые ведём прямо сейчас. Все цифры из рекламных кабинетов Meta, скриншоты рядом.</p>
     <div class="cases">
       <article class="case">
+        <span class="now">Работаем сейчас</span>
         <span class="tag">Крупный магазин экзотических фруктов, Алматы</span>
         <h3>Mango Fruits</h3>
         <p class="muted">Сделали для клиента полный цикл: разработали веб-приложение, внедрили ИИ-администратора в WhatsApp, запустили таргет и ведём SMM. ИИ-администратор принимает заказ и отправляет его в группу филиалов.</p>
-        <div class="big">
-          <div><b class="nw">2 200</b><span>переходов по ссылке в приложение</span></div>
-          <div><b>65</b><span>переписок в WhatsApp</span></div>
-          <div><b class="nw">$90</b><span>рекламный бюджет</span></div>
-        </div>
-        <ul>
-          <li>Переход по ссылке по $0,02</li>
-          <li>Переписка в WhatsApp по $0,59</li>
-          <li>Веб-приложение для заказов</li>
-          <li>ИИ-администратор: собирает заказ и передаёт филиалам</li>
-          <li>SMM: Reels с обзорами фруктов и новых поступлений</li>
-        </ul>
+        <div class="camp"><h4>Реклама в приложение</h4><div class="big"><div><b>1 961</b><span>переход в приложение</span></div><div><b>$0,045</b><span>цена перехода</span></div><div><b>45 552</b><span>охват</span></div><div><b>$88</b><span>бюджет</span></div></div><figure><img src="mango-app.webp" width="900" height="421" loading="lazy" alt="Mango Fruits: Реклама в приложение, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+        <div class="camp"><h4>Заказы в WhatsApp с ИИ-администратором</h4><div class="big"><div><b>112</b><span>переписок с клиентами</span></div><div><b>$0,60</b><span>цена переписки</span></div><div><b>12 545</b><span>охват</span></div><div><b>$68</b><span>бюджет</span></div></div><figure><img src="mango-wa.webp" width="900" height="458" loading="lazy" alt="Mango Fruits: Заказы в WhatsApp с ИИ-администратором, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+        <p class="point">160 000+ просмотров у одного Reels в аккаунте клиента</p>
       </article>
       <article class="case">
+        <span class="now">Работаем сейчас</span>
         <span class="tag">Ремонт техники Apple, Алматы</span>
         <h3>2Bro Service</h3>
-        <p class="muted">Мастер один и разрывался между ремонтом и ответами клиентам. Сняли ролики про замену матриц MacBook, запустили лиды через сайт и переписки в Instagram.</p>
-        <div class="big">
-          <div><b>286</b><span>обращений за месяц</span></div>
-          <div><b class="nw">$1,49</b><span>средняя цена обращения</span></div>
-          <div><b class="nw">$425</b><span>рекламный бюджет</span></div>
-        </div>
-        <ul>
-          <li>102 заявки с сайта по $2,15</li>
-          <li>151 переписка «MacBook на ремонт» по $1,15</li>
-          <li>33 переписки на общий профиль по $0,96</li>
-          <li>Сделали лендинг для трафика с рекламы</li>
-        </ul>
+        <p class="muted">Мастер один и разрывался между ремонтом и ответами клиентам. Сняли ролики про замену матриц MacBook, сделали лендинг, запустили заявки через сайт и переписки.</p>
+        <div class="camp"><h4>Заявки с сайта</h4><div class="big"><div><b>130</b><span>заявок с контактами</span></div><div><b>$2,18</b><span>цена заявки</span></div><div><b>46 016</b><span>охват</span></div><div><b>$284</b><span>бюджет</span></div></div><figure><img src="2bro-leads.webp" width="900" height="505" loading="lazy" alt="2Bro Service: Заявки с сайта, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+        <div class="camp"><h4>Переписки: ремонт MacBook</h4><div class="big"><div><b>178</b><span>переписок с клиентами</span></div><div><b>$1,16</b><span>цена переписки</span></div><div><b>54 572</b><span>охват</span></div><div><b>$206</b><span>бюджет</span></div></div><figure><img src="2bro-chats.webp" width="900" height="460" loading="lazy" alt="2Bro Service: Переписки: ремонт MacBook, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+      </article>
+      <article class="case">
+        <span class="now">Работаем сейчас</span>
+        <span class="tag">Премиальная мебель и кухонные гарнитуры</span>
+        <h3>Global TM</h3>
+        <p class="muted">Средний чек 1,5 млн ₸. Ведём таргет на переписки в Instagram.</p>
+        <div class="camp"><h4>Переписки в Instagram</h4><div class="big"><div><b>245</b><span>переписок с клиентами</span></div><div><b>$3,25</b><span>цена переписки</span></div><div><b>25 162</b><span>охват</span></div><div><b>51 114</b><span>показов</span></div></div><figure><img src="global-tm.webp" width="900" height="470" loading="lazy" alt="Global TM: Переписки в Instagram, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+        <p class="point">Обращение за $3,25 при среднем чеке 1,5 млн ₸</p>
+      </article>
+      <article class="case">
+        <span class="now">Работаем сейчас</span>
+        <span class="tag">Аренда коммерческого помещения 200 м²</span>
+        <h3>ИП «М.Ю»</h3>
+        <p class="muted">Сняли видео помещения и запустили таргет на поиск арендатора.</p>
+        <div class="camp"><h4>Переписки с арендаторами за 8 дней</h4><div class="big"><div><b>45</b><span>переписок</span></div><div><b>$0,50</b><span>цена переписки</span></div><div><b>3 734</b><span>охват</span></div><div><b>$22</b><span>бюджет</span></div></div><figure><img src="mu-rent.webp" width="900" height="462" loading="lazy" alt="ИП «М.Ю»: Переписки с арендаторами за 8 дней, рекламный кабинет Meta"><figcaption>Скриншот из рекламного кабинета Meta</figcaption></figure></div>
+        <p class="point">45 переписок за 8 дней при бюджете $3,50 в день</p>
       </article>
     </div>
   </div>
@@ -232,6 +248,7 @@ footer .logo{height:20px}
         <a class="btn" href="https://wa.me/77472007020">Хочу под ключ</a>
       </div>
     </div>
+    <p class="note">Также снимаем рекламные ролики на профессиональную камеру, стоимость подскажем в WhatsApp.</p>
     <p class="note">Работаем официально по договору с ИП, выдаём счёт и акт выполненных работ.</p>
   </div>
 </section>
@@ -250,8 +267,8 @@ footer .logo{height:20px}
 
 <section class="band" id="portfolio">
   <div class="wrap">
-    <h2>Портфолио: 21 бренд</h2>
-    <p class="lead">Проекты, над которыми работала наша команда. Нажмите на карточку, откроется Instagram проекта.</p>
+    <h2>Также работали с</h2>
+    <p class="lead">Ещё 29 проектов, над которыми работала наша команда. У карточек с @ можно открыть Instagram проекта.</p>
     <div class="groups" id="groups"></div>
   </div>
 </section>
@@ -293,27 +310,28 @@ footer .logo{height:20px}
 <script>
 {
 const cases=[
-  {name:"Mango Fruits",sub:"фрукты",rows:[["Переходы по ссылке в приложение",2200,"$0,02"],["Переписки в WhatsApp",65,"$0,59"]]},
-  {name:"2Bro Service",sub:"ремонт Apple",rows:[["Заявки с сайта",102,"$2,15"],["Переписки «MacBook на ремонт»",151,"$1,15"],["Переписки на профиль",33,"$0,96"]]}
+  {name:"Mango Fruits",sub:"фрукты",rows:[["Переходы в приложение",1961,"$0,045"],["Переписки в WhatsApp",112,"$0,60"]]},
+  {name:"2Bro Service",sub:"ремонт Apple",rows:[["Переписки «ремонт MacBook»",178,"$1,16"],["Заявки с сайта",130,"$2,18"]]},
+  {name:"Global TM",sub:"премиальная мебель",rows:[["Переписки в Instagram",245,"$3,25"]]},
+  {name:"ИП «М.Ю»",sub:"аренда помещения",rows:[["Переписки за 8 дней",45,"$0,50"]]}
 ];
 const fmt=n=>n.toLocaleString("ru-RU");
 const board=document.getElementById("board");
 board.innerHTML=cases.map(c=>{
-  const max=Math.max(...c.rows.map(r=>r[1]));
   return `<div class="case-h"><strong>${c.name}</strong><em>${c.sub}</em></div>`+c.rows.map(r=>
-    `<div class="row"><span class="lab">${r[0]}</span><span class="val">${fmt(r[1])} <span class="muted" style="font:500 13px Inter">по ${r[2]}</span></span><div class="bar"><i style="width:${Math.max(6,Math.round(r[1]/max*100))}%"></i></div></div>`).join("");
+    `<div class="row"><span class="lab">${r[0]}</span><span class="val">${fmt(r[1])} <span class="muted" style="font:500 13px Inter">по ${r[2]}</span></span>${r[1]>245?"":`<div class="bar"><i style="width:${Math.round(r[1]/245*100)}%"></i></div>`}</div>`).join("");
 }).join("");
 
 const groups=[
-  ["Стройка, мебель и интерьер",[["Ramerra","Мебель: диваны, кровати, матрасы","ramerra_official"],["Global TM","Корпусная мебель на заказ","globaltm.kz"],["Центр ламината","Напольные покрытия, опт и розница","centrlaminata.kz"],["Мир обоев","Магазин обоев в Алматы","miroboev_kz"],["Lampadario","Светильники и люстры для интерьера","lampadario.kz"],["Fan Азия","LED-освещение: производство и опт","fan_aziya_"]]],
-  ["Медицина",[["Cellea Clinic","Клиника IV-терапии в Алматы","cellea.clinic"],["Celine Clinic","Косметологическая клиника","celine__clinic"],["Expert Neuro","Неврология и реабилитация","expert.neuro"],["Green Clinic","Медицинский центр в Астане","greenclinic_astana"]]],
-  ["Рестораны и спорт",[["Turandot","Ресторан китайской кухни","turandot.kz"],["Mura","Национальная кухня и вино","mura.restaurant.kz"],["mcd_kz","Сеть ресторанов быстрого питания","mcd_kz"],["Urban Gym","Фитнес-клуб в Алматы","urbangym.kz"]]],
+  ["Стройка, мебель и интерьер",[["Ramerra","Мебель: диваны, кровати, матрасы","ramerra_official"],["Центр ламината","Напольные покрытия, опт и розница","centrlaminata.kz"],["Мир обоев","Магазин обоев в Алматы","miroboev_kz"],["Lampadario","Светильники и люстры для интерьера","lampadario.kz"],["Fan Азия","LED-освещение: производство и опт","fan_aziya_"],["ТехСтройАзия","Генераторы и строительная техника","tehstroiasia"],["RS Group","",""]]],
+  ["Медицина и красота",[["Cellea Clinic","Клиника IV-терапии в Алматы","cellea.clinic"],["Celine Clinic","Косметологическая клиника","celine__clinic"],["Expert Neuro","Неврология и реабилитация","expert.neuro"],["Green Clinic","Медицинский центр в Астане","greenclinic_astana"],["Fortis Dent","Стоматология",""],["Beauty Planet","",""]]],
+  ["Рестораны и спорт",[["Turandot","Ресторан китайской кухни","turandot.kz"],["Mura","Национальная кухня и вино","mura.restaurant.kz"],["mcd_kz","Сеть ресторанов быстрого питания","mcd_kz"],["Jalyn Et","Шашлычная в Алматы",""],["Urban Gym","Фитнес-клуб в Алматы","urbangym.kz"]]],
   ["Авто",[["Helios","Сеть АЗС по Казахстану","helios_kz"],["Спец Авто","Переоборудование автомобилей","spec.auto.kz"],["Auto Light","Реставрация и тюнинг фар","auto_light_kz"],["Monaco Service","Автосервис в Алматы","monacoservice.almaty"],["Avtomoda Premium","Автобизнес, премиум-сегмент","avtomoda_premium"]]],
-  ["Опт, розница и другие",[["Passo Chantal","Носки и колготки, опт и розница","passo.chantal"],["Specto","Проект в Казахстане","specto.kz"]]]
+  ["Услуги, торговля, мероприятия",[["Kaz Protect Group","Охранное агентство, сотрудничество в 2024 году",""],["Passo Chantal","Носки и колготки, опт и розница","passo.chantal"],["Specto","Проект в Казахстане","specto.kz"],["Визаро","",""],["Ice MC & Nana Darkman","Тур",""],["Ретро-фестиваль","Celentano Retro Bar",""]]]
 ];
 document.getElementById("groups").innerHTML=groups.map(([t,items])=>
   `<div class="group"><h3>${t}</h3><div class="brands">`+items.map(([n,d,ig])=>
-    `<a class="brand" href="https://instagram.com/${ig}"><strong>${n}</strong><span>${d}</span><small>@${ig}</small></a>`).join("")+`</div></div>`).join("");
+    ig?`<a class="brand" href="https://instagram.com/${ig}"><strong>${n}</strong><span>${d}</span><small>@${ig}</small></a>`:`<div class="brand plain"><strong>${n}</strong><span>${d}</span></div>`).join("")+`</div></div>`).join("");
 }
 </script>
 </body>
