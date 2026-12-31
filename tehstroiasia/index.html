@@ -2,384 +2,386 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>TehStroiAsia</title>
-<meta name="claude:search" content="Сайт ТехСтройАзия: дизельные генераторы от 5 до 1000 кВт, станки для арматуры, техника для бетона, трамбовки и виброплиты со склада в Алматы. Галерея техники листается пальцем, у каждой модели свои характеристики, отдельные страницы по разделам, подбор генератора, калькулятор мощности, видео со склада и кнопки WhatsApp. Светлый деловой сайт с чёрным и жёлтым.">
-<meta name="description" content="Дизельные генераторы от 5 до 1000 кВт и стройтехника со склада в Алматы. Доставка по Казахстану.">
+<meta name="description" content="Дизельные генераторы от 5 до 1000 кВт и строительная техника со склада в Алматы. Видео техники до оплаты, доставка по Казахстану.">
 <meta property="og:title" content="TehStroiAsia">
+<meta property="og:description" content="Генераторы и стройтехника со склада в Алматы">
+<meta property="og:image" content="g/00.webp">
 <meta name="theme-color" content="#111111">
 <link rel="icon" href="logo.jpg">
 <style>
 @font-face{font-family:M;src:url(com-cyr.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:M;src:url(com-lat.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{--y:#FFC21A;--ink:#141414;--mut:#5f5f5c;--line:#e4e2dd;--bg:#fff;--soft:#f3f2ef;--wa:#1fae55}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:112px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 M,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
-img,video{display:block;max-width:100%}
-h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.01em}
-h2{font-size:clamp(26px,6.8vw,40px);font-weight:800}
-.w{max-width:1200px;margin:0 auto;padding:0 16px}
-.sec{padding:48px 0}
-.lead{color:var(--mut);margin:10px 0 0;max-width:62ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 20px;border-radius:14px;border:0;font-weight:700;font-size:16px;text-decoration:none;background:var(--y);color:#111}
-.btn.ln{background:#fff;border:1.5px solid var(--line)}.btn.wa{background:var(--wa);color:#fff}
-.btn svg{width:20px;height:20px;flex:none}
-:focus-visible{outline:3px solid #1d6fe0;outline-offset:2px}
-[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+:root{--y:#FFD500;--y2:#F5C400;--k:#111;--k2:#1c1c1c;--k3:#262626;--g:#25D366;--g2:#1fb457;--t:#1a1a1a;--mut:#6b6b6b;--line:#e8e8e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{font-family:M,Arial,sans-serif;color:var(--t);background:#fff;-webkit-font-smoothing:antialiased;line-height:1.45}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 18px}
+
+/* header */
+.hd{position:sticky;top:0;z-index:50;background:var(--k);color:#fff}
+.hd .w{display:flex;align-items:center;gap:12px;height:60px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:21px;letter-spacing:.2px}
+.logo img{width:42px;height:42px;border-radius:8px}
+.logo b{color:var(--y)}
+.hd .sp{flex:1}
+.hd nav{display:none;gap:22px;font-size:14px;font-weight:600}
+.hd nav a:hover{color:var(--y)}
+.ic{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--y);color:var(--y)}
+.ic svg{width:20px;height:20px}
+.bur{width:42px;height:42px;display:grid;place-items:center}
+.bur i{display:block;width:26px;height:3px;background:var(--y);border-radius:2px;box-shadow:0 8px 0 var(--y),0 -8px 0 var(--y)}
+.hdq{display:none;background:var(--y);color:var(--k);font-weight:800;font-size:14px;padding:11px 18px;border-radius:8px}
+.menu{position:fixed;inset:60px 0 0 0;background:var(--k);color:#fff;z-index:49;padding:22px;display:none;flex-direction:column;gap:4px}
+.menu.on{display:flex}
+.menu a{font-size:20px;font-weight:700;padding:13px 0;border-bottom:1px solid #2c2c2c}
+.menu .btn{margin-top:18px}
+
+/* buttons */
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;padding:13px 16px;border-radius:8px;font-weight:800;font-size:15px;text-align:center}
+.by{background:var(--y);color:var(--k);border:1.5px solid #e3bd00}
+.by:active{background:var(--y2)}
+.bg{background:#7EE07E;color:var(--k);border:1.5px solid #5cc95c}
+.bg2{background:var(--g);color:#fff}
+.bk{background:var(--k);color:#fff}
+
+/* hero */
+.hero{background:var(--k);color:#fff;position:relative;overflow:hidden}
+.hero .ph{position:relative;aspect-ratio:4/3.3;background:#000}
+.hero .ph img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.hero .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88) 0%,rgba(0,0,0,.55) 48%,rgba(0,0,0,0) 78%),linear-gradient(0deg,rgba(17,17,17,1) 0%,rgba(17,17,17,0) 30%)}
+.hero .tx{position:absolute;left:0;right:0;top:0;padding:20px 18px;z-index:2}
+.tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,213,0,.12);border:1.5px solid var(--y);color:var(--y);font-weight:800;font-size:12px;text-transform:uppercase;padding:7px 11px;border-radius:6px;letter-spacing:.3px}
+.hero h1{font-size:31px;line-height:1.05;font-weight:900;text-transform:uppercase;margin-top:14px;max-width:330px}
+.hero h1 span{color:var(--y);display:block}
+.hero .sub{margin-top:12px;font-size:15px;max-width:300px;color:#e6e6e6}
+.badges{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 18px 16px;position:relative;z-index:2;margin-top:-34px}
+.bd{background:#fff;color:var(--k);border-radius:10px;padding:10px 6px;text-align:center;font-size:11.5px;line-height:1.2;font-weight:600}
+.bd svg{width:26px;height:26px;margin:0 auto 6px;color:var(--k)}
+.bd b{display:block;font-size:12.5px;font-weight:900;text-transform:uppercase;margin-bottom:2px}
+.hcta{padding:4px 18px 22px;display:grid;gap:10px}
+.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#2a2a2a;border-top:1px solid #2a2a2a}
+.strip div{background:var(--k);padding:14px 16px;display:flex;gap:10px;align-items:center;font-size:12.5px;color:#cfcfcf}
+.strip b{color:var(--y);font-size:20px;font-weight:900;white-space:nowrap}
+
+/* dark catalog intro */
+.dark{background:var(--k2);color:#fff;padding:34px 0 30px}
+h2{font-size:28px;font-weight:900;text-align:center;line-height:1.15}
+.dark .lead{color:#d9d9d9;text-align:center;margin:14px auto 0;max-width:620px;font-size:15.5px}
+.chk{list-style:none;margin-top:26px;display:grid;gap:20px}
+.chk li a,.chk li{display:flex;gap:14px;align-items:flex-start}
+.chk .cm{flex:0 0 34px;height:34px;border-radius:50%;border:2.5px solid var(--y);display:grid;place-items:center;color:var(--y)}
+.chk .cm svg{width:18px;height:18px}
+.chk b{display:block;font-size:16px;font-weight:800}
+.chk small{display:block;font-size:13px;color:#bdbdbd;margin-top:3px}
+.chk .n{color:var(--y);font-weight:800}
+
+/* catalog */
+.cat{padding:30px 0 10px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 18px 14px;margin:0 -18px;scrollbar-width:none;position:sticky;top:60px;background:#fff;z-index:20}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:10px 15px;border-radius:30px;border:1.5px solid var(--k);font-weight:700;font-size:14px;white-space:nowrap}
+.chip.on{background:var(--k);color:var(--y)}
+.grp{padding-top:14px}
+.grp h3{font-size:22px;font-weight:900;margin:12px 0 4px;display:flex;align-items:center;gap:10px}
+.grp h3::before{content:"";width:6px;height:24px;background:var(--y);border-radius:3px}
+.grp p.gd{color:var(--mut);font-size:14px;margin-bottom:12px}
+.cards{display:grid;grid-template-columns:1fr;gap:28px;margin-top:8px}
+.card .im{display:block;position:relative;aspect-ratio:1/1.05;border-radius:4px;overflow:hidden;background:#f1f1f1}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .im img{transform:scale(1.03)}
+.card .lg{position:absolute;left:10px;top:10px;display:flex;align-items:center;gap:6px;background:rgba(17,17,17,.82);color:#fff;font-weight:900;font-size:12px;padding:5px 8px 5px 5px;border-radius:6px}
+.card .lg img{width:22px;height:22px;border-radius:4px}
+.card .lg b{color:var(--y)}
+.card .pw{position:absolute;right:10px;top:10px;background:var(--y);color:var(--k);font-weight:900;font-size:15px;padding:6px 10px;border-radius:6px}
+.card .vd{position:absolute;left:10px;bottom:10px;background:rgba(17,17,17,.82);color:#fff;font-size:12px;font-weight:700;padding:6px 9px;border-radius:6px;display:flex;gap:6px;align-items:center}
+.card .vd i{width:0;height:0;border-left:8px solid var(--y);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.card h4{font-size:21px;font-weight:800;line-height:1.2;margin:14px 0 6px}
+.card .ch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.card .ch span{font-size:12.5px;background:#f3f3f3;border-radius:5px;padding:4px 8px;color:#444}
+.card .bt{display:grid;gap:9px}
+.card .btn{padding:12px;font-size:14px}
+
+/* advantages */
+.adv{padding:36px 0}
+.adv .lead{color:var(--mut);text-align:center;max-width:600px;margin:12px auto 0;font-size:15px}
+.ag{display:grid;gap:18px;margin-top:22px}
+.ai{border-radius:14px;overflow:hidden;background:var(--k);color:#fff}
+.ai .p{aspect-ratio:16/9.5;position:relative}
+.ai .p img{width:100%;height:100%;object-fit:cover}
+.ai .p::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(17,17,17,.95),rgba(17,17,17,0) 55%)}
+.ai .p span{position:absolute;left:14px;bottom:12px;z-index:2;font-size:22px;font-weight:900;text-transform:uppercase;line-height:1.05}
+.ai .p span em{font-style:normal;color:var(--y);display:block}
+.ai .d{padding:12px 14px 16px;font-size:14px;color:#cfcfcf}
+
+/* services yellow */
+.srv{background:var(--y);padding:34px 0}
+.srv p.big{font-weight:700;text-align:center;font-size:16.5px;line-height:1.5;margin-top:16px;max-width:760px;margin-left:auto;margin-right:auto}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:24px}
+.pg img{width:100%;aspect-ratio:1/0.78;object-fit:cover;border-radius:10px}
+.steps{display:grid;gap:10px;margin-top:22px}
+.st{background:var(--k);color:#fff;border-radius:12px;padding:14px;display:flex;gap:12px;align-items:flex-start}
+.st b{flex:0 0 34px;height:34px;border-radius:8px;background:var(--y);color:var(--k);display:grid;place-items:center;font-weight:900;font-size:17px}
+.st h5{font-size:16px;font-weight:800}
+.st p{font-size:13.5px;color:#cfcfcf;margin-top:2px}
+
+/* why */
+.why{padding:36px 0}
+.why .lead{text-align:center;color:#444;max-width:640px;margin:14px auto 0;font-size:15.5px}
+.why .chk{color:var(--t);max-width:640px;margin-left:auto;margin-right:auto}
+.why .chk small{color:var(--mut)}
+.why .chk .cm{border-color:var(--y2);color:var(--y2)}
+.vid{margin-top:26px;border-radius:14px;overflow:hidden;background:#000;position:relative;max-width:420px;margin-left:auto;margin-right:auto}
+.vid video{width:100%;display:block;aspect-ratio:9/16;object-fit:cover}
+.vid .cap{position:absolute;left:12px;top:12px;background:var(--y);color:var(--k);font-weight:800;font-size:13px;padding:6px 10px;border-radius:6px}
+
+/* contacts */
+.ct{background:var(--k);color:#fff;padding:34px 0 26px}
+.ct h2{text-align:left}
+.ci{margin-top:18px;display:grid;gap:12px;font-size:15px}
+.ci div{display:flex;gap:12px;align-items:flex-start}
+.ci svg{flex:0 0 22px;width:22px;height:22px;color:var(--y);margin-top:1px}
+.ci a{color:var(--y);font-weight:800}
+.ci small{color:#a9a9a9;display:block}
+.ct .btns{display:grid;gap:10px;margin-top:22px}
+.ft{background:#0a0a0a;color:#7d7d7d;font-size:12.5px;padding:18px 0 90px;text-align:center}
+
+/* float */
+.fwa{position:fixed;right:14px;bottom:18px;z-index:40;width:62px;height:62px;border-radius:50%;background:var(--g);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3);color:#fff;font-size:9.5px;font-weight:800;text-align:center;line-height:1}
+.fwa svg{width:28px;height:28px;margin:0 auto 1px}
+.fcall{position:fixed;left:14px;bottom:18px;z-index:40;background:var(--y);color:var(--k);font-weight:900;padding:14px 18px;border-radius:40px;box-shadow:0 6px 20px rgba(0,0,0,.3);display:flex;gap:8px;align-items:center;font-size:15px}
+.fcall svg{width:18px;height:18px}
+
+/* modal */
+.md{position:fixed;inset:0;z-index:100;background:#fff;overflow-y:auto;display:none;-webkit-overflow-scrolling:touch}
+.md.on{display:block}
+.mtop{position:sticky;top:0;z-index:3;background:var(--k);color:#fff;display:flex;align-items:center;gap:10px;height:56px;padding:0 10px}
+.mtop button{display:flex;align-items:center;gap:6px;font-weight:700;font-size:15px;padding:8px}
+.mtop button svg{width:20px;height:20px;color:var(--y)}
+.mtop .sp{flex:1}
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#111}
+.gal::-webkit-scrollbar{display:none}
+.gal>*{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:1/1.05;object-fit:cover;width:100%;background:#000}
+.dots{display:flex;justify-content:center;gap:6px;padding:10px 0 0}
+.dots i{width:7px;height:7px;border-radius:50%;background:#d0d0d0}
+.dots i.on{background:var(--k);width:20px;border-radius:4px}
+.mb{padding:10px 18px 120px;max-width:720px;margin:0 auto}
+.mb h1{font-size:25px;font-weight:900;line-height:1.15;margin-top:8px}
+.mb .ch{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.mb .ch span{font-size:13px;background:var(--y);border-radius:5px;padding:5px 9px;font-weight:700}
+.mb .ds{margin-top:14px;font-size:15.5px;color:#333}
+.mb h3{font-size:18px;font-weight:900;margin:24px 0 10px}
+.spec{width:100%;border-collapse:collapse;font-size:14.5px}
+.spec td{padding:10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.spec td:first-child{color:var(--mut);width:46%;padding-right:10px}
+.spec td:last-child{font-weight:700}
+.tips{list-style:none;display:grid;gap:10px}
+.tips li{display:flex;gap:10px;font-size:14.5px}
+.tips li::before{content:"";flex:0 0 8px;height:8px;margin-top:7px;border-radius:2px;background:var(--y2)}
+.uses{display:flex;flex-wrap:wrap;gap:8px}
+.uses span{border:1.5px solid var(--k);border-radius:30px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:4;background:#fff;border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.mbar .btn{padding:13px 8px;font-size:14px}
+.back{margin-top:22px}
+
+@media(min-width:760px){
+ .hd nav{display:flex}.bur{display:none}.hdq{display:block}
+ .hero .ph{aspect-ratio:16/6.6}
+ .hero .tx{padding:56px 40px}
+ .hero h1{font-size:54px;max-width:640px}
+ .hero .sub{font-size:18px;max-width:480px}
+ .badges{grid-template-columns:repeat(3,200px);padding:0 40px 20px;margin-top:-90px}
+ .hcta{grid-template-columns:repeat(2,340px);padding:6px 40px 30px}
+ .strip{grid-template-columns:repeat(4,1fr)}
+ h2{font-size:38px}
+ .chk{grid-template-columns:1fr 1fr;gap:26px 40px}
+ .chips{justify-content:center}
+ .cards{grid-template-columns:repeat(3,1fr);gap:30px 24px}
+ .ag{grid-template-columns:repeat(4,1fr)}
+ .pg{grid-template-columns:repeat(3,1fr)}
+ .steps{grid-template-columns:repeat(4,1fr)}
+ .ct .w{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+ .fcall{display:none}
+ .gal{max-width:720px;margin:0 auto}
+ .mbar{max-width:720px;margin:0 auto;border:1px solid var(--line);border-radius:12px 12px 0 0}
+}
 </style>
 </head>
 <body>
 
-<style>
-.top{position:sticky;top:0;z-index:40;background:#111;color:#fff}
-.top .w{display:flex;align-items:center;gap:12px;height:60px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px}
-.logo img{width:40px;height:40px;border-radius:50%}
-.logo b{color:var(--y)}
-.tel{margin-left:auto;font-weight:700;font-size:15px;text-decoration:none;display:flex;align-items:center;gap:6px}
-.tel svg{width:18px;height:18px}
-.sub{position:sticky;top:60px;z-index:39;background:#111;border-top:1px solid #ffffff1a}
-.sub .w{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-top:8px;padding-bottom:8px}.sub .w::-webkit-scrollbar{display:none}
-.sub a{flex:none;color:#ddd;text-decoration:none;font-size:14px;font-weight:600;padding:7px 14px;border-radius:20px;border:1px solid #ffffff2a}
-.sub a.on{background:var(--y);color:#111;border-color:var(--y)}
-</style>
-<header class="top"><div class="w">
- <a class="logo" href="#home"><img src="logo.jpg" alt="Логотип TSA">TehStroi<b>Asia</b></a>
- <a class="tel" href="tel:+77021222365"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg>+7 702 122 23 65</a>
+<header class="hd"><div class="w">
+ <a class="logo" href="#top" onclick="closeM()"><img src="logo.jpg" alt="TSA"><span>TehStroi<b>Asia</b></span></a>
+ <div class="sp"></div>
+ <nav><a href="#catalog">Каталог техники</a><a href="#adv">Преимущества</a><a href="#srv">Услуги</a><a href="#why">О нас</a><a href="#contacts">Контакты</a></nav>
+ <a class="ic" href="tel:+77021222365" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+ <a class="hdq" href="#" data-wa="Здравствуйте! Хочу получить коммерческое предложение.">Получить КП</a>
+ <button class="bur" aria-label="Меню" onclick="tm()"><i></i></button>
 </div></header>
-<div class="sub"><div class="w" id="subn"></div></div>
+<div class="menu" id="menu">
+ <a href="#catalog" onclick="tm()">Каталог техники</a><a href="#adv" onclick="tm()">Наши преимущества</a><a href="#srv" onclick="tm()">Наши услуги</a><a href="#why" onclick="tm()">Почему выбирают нас</a><a href="#contacts" onclick="tm()">Контакты</a>
+ <a class="btn by" href="#" data-wa="Здравствуйте! Хочу получить коммерческое предложение.">Получить коммерческое предложение</a>
+</div>
 
-<style>
-.ag{position:relative}
-.agt{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;gap:12px;padding:0 16px;scroll-padding:0 16px;-webkit-overflow-scrolling:touch}.agt::-webkit-scrollbar{display:none}
-.sl{flex:0 0 86%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;border:1.5px solid var(--line)}
-.sl .ph{position:relative;aspect-ratio:4/5;background:var(--soft);overflow:hidden;border:0;padding:0;display:block;width:100%}
-.sl .ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.06);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.sl.cur .ph img{transform:scale(1)}
-.sl .no{position:absolute;left:12px;top:12px;background:#111;color:#fff;font-weight:800;font-size:13px;padding:5px 10px;border-radius:10px}
-.sl .kw{position:absolute;right:12px;top:12px;background:var(--y);color:#111;font-weight:800;font-size:16px;padding:6px 12px;border-radius:10px}
-.sl .vd{position:absolute;right:12px;bottom:12px;background:#000b;color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:10px}
-.sl .bd{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
-.sl h3{font-size:19px;font-weight:800;line-height:1.2}
-.sl dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin:0}
-.sl dt,.sl dd{margin:0;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
-.sl dt{color:var(--mut)}.sl dd{font-weight:700;text-align:right}
-.sl .ac{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:auto;padding-top:6px}
-.sl .ac .btn{min-height:48px;font-size:15px;padding:0 10px}
-.agn{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 0;max-width:1200px;margin:0 auto}
-.bar2{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}.bar2 i{display:block;height:100%;background:#111;width:0;transition:width .3s}
-.agn b{font-size:14px;min-width:54px;text-align:center}
-.arr{display:flex;gap:8px}.arr button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:22px;line-height:1}
-.dk .sl{background:#1b1b1b;border-color:#2c2c2c;color:#fff}.dk .sl dt{color:#a9a7a2}.dk .sl dt,.dk .sl dd{border-color:#ffffff1a}.dk .bar2{background:#ffffff26}.dk .bar2 i{background:var(--y)}.dk .arr button{background:#1b1b1b;border-color:#333;color:#fff}.dk .sl .ac .btn.ln{background:transparent;color:#fff;border-color:#ffffff40}
-@media(min-width:700px){.sl{flex-basis:46%}}
-@media(min-width:1100px){.sl{flex-basis:31%;scroll-snap-align:start}.agt{padding:0 max(16px,calc(50vw - 584px));scroll-padding:0 max(16px,calc(50vw - 584px))}}
-.rail{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.rail::-webkit-scrollbar{display:none}
-.chip{flex:none;min-height:44px;padding:0 16px;border-radius:24px;border:1.5px solid var(--line);background:#fff;font-weight:700;font-size:15px;display:inline-flex;align-items:center}
-.dk .chip{background:transparent;color:#fff;border-color:#ffffff33}.chip.on{background:var(--y)!important;color:#111!important;border-color:var(--y)!important}
-.sh2{display:flex;align-items:end;justify-content:space-between;gap:12px}
-.all{flex:none;font-weight:700;font-size:15px;text-decoration:none;border-bottom:2px solid var(--y);padding-bottom:2px;white-space:nowrap}
-</style>
-
-<main id="home">
-
-<style>
-.hero{position:relative;background:#111;color:#fff;overflow:hidden}
-.ss{position:absolute;inset:0}.ss img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.2s ease,transform 6s linear}.ss img.on{opacity:1;transform:scale(1)}
-.cap{position:absolute;z-index:2;right:12px;top:14px;background:#000a;color:#fff;font-size:12px;font-weight:600;padding:6px 10px;border-radius:10px}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#1116 0,#1112 30%,#111d 66%,#111 100%)}
-.hero .w{z-index:1;position:relative;padding-top:90px;padding-bottom:24px;min-height:calc(100svh - 112px);display:flex;flex-direction:column;justify-content:flex-end}
-.hero h1{font-size:clamp(32px,9vw,62px);font-weight:800;max-width:14ch}
-.hero h1 span{color:var(--y)}
-.hero p{font-size:16px;color:#e6e4df;max-width:44ch;margin:12px 0 18px}
-.hero .acts{display:grid;gap:10px;grid-template-columns:1fr 1fr;max-width:460px}
-.hero .acts .btn{font-size:15px;padding:0 10px}
-.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#ffffff30;border-radius:16px;overflow:hidden;margin-top:20px;max-width:720px}
-.facts div{background:#111111e0;padding:12px 14px}
-.facts b{display:block;font-size:21px;font-weight:800;color:var(--y)}
-.facts span{font-size:12.5px;color:#cfcdc8}
-@media(min-width:900px){.hero .w{min-height:620px}.facts{grid-template-columns:repeat(4,minmax(0,1fr))}.ss{left:46%}.hero::after{background:linear-gradient(90deg,#111 0,#111 40%,#1110 72%)}}
-</style>
+<main id="top">
 <section class="hero">
- <div class="ss" id="ss"></div><div class="cap" id="cap"></div>
- <div class="w">
-  <h1>Генераторы и стройтехника <span>со склада в Алматы</span></h1>
-  <p>Дизельные генераторы от 5 до 1000 кВт, станки для арматуры, техника для бетона и уплотнения грунта. Покажем вашу машину на видео до оплаты.</p>
-  <div class="acts"><a class="btn" href="#pick">Подобрать генератор</a><a class="btn ln" style="background:transparent;color:#fff;border-color:#ffffff60" href="#gens">Смотреть технику</a></div>
-  <div class="facts"><div><b>10 лет</b><span>на рынке спецтехники</span></div><div><b>100+</b><span>довольных клиентов по Казахстану</span></div><div><b>Склад</b><span>в Алматы, техника на месте</span></div><div><b>РК</b><span>доставка по всему Казахстану</span></div></div>
+ <div class="ph"><img src="g/00.webp" alt="Дизельные генераторы на складе в Алматы" fetchpriority="high"></div>
+ <div class="tx">
+  <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5z"/></svg>Склад в Алматы</span>
+  <h1>Надёжная техника <span>для вашей стройки</span></h1>
+  <p class="sub">Дизельные генераторы от 5 до 1000 кВт и стройтехника в наличии. Покажем вашу машину на видео до оплаты.</p>
  </div>
 </section>
-
-<style>
-.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
-.cat{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1;background:#ddd;text-decoration:none;display:block}
-.cat:first-child{grid-column:span 2;aspect-ratio:2/1}
-.cat img{width:100%;height:100%;object-fit:cover}
-.cat span{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;background:linear-gradient(#0000,#000c);color:#fff;font-weight:800;font-size:17px;line-height:1.2}
-.cat small{display:block;font-weight:600;font-size:12px;color:var(--y)}
-@media(min-width:900px){.cats{grid-template-columns:repeat(5,minmax(0,1fr))}.cat:first-child{grid-column:auto;aspect-ratio:1}}
-</style>
-<section class="sec" style="padding-bottom:16px"><div class="w"><h2>Разделы</h2><p class="lead">Нажмите на раздел: откроется отдельная страница со всей техникой.</p><div class="cats" id="cats"></div></div></section>
-
-<section class="sec dk" id="gens" style="background:#111;color:#fff;margin-top:32px">
- <div class="w"><h2>Дизельные генераторы</h2><p class="lead" style="color:#bdbbb6">Листайте вправо: у каждой модели свои характеристики. Выберите мощность, чтобы перейти к нужной.</p>
-  <div class="rail" id="pw" style="margin-top:16px"></div></div>
- <div class="ag" id="agGen" style="margin-top:18px"></div>
-</section>
-
-<div id="others"></div>
-
-<style>
-.ab{background:var(--soft)}
-.vw{display:grid;gap:12px;justify-items:center;margin-top:22px}
-.vid{position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:9/16;max-height:76svh;width:100%;max-width:440px;margin:0}
-.vid video{width:100%;height:100%;object-fit:cover}
-.vid button{position:absolute;inset:0;border:0;background:#0003;display:grid;place-items:center}
-.vid button span{width:74px;height:74px;border-radius:50%;background:var(--y);display:grid;place-items:center}
-.vid button svg{width:30px;height:30px;margin-left:4px}
-.vid figcaption{position:absolute;left:12px;bottom:12px;background:#000b;color:#fff;border-radius:10px;padding:6px 10px;font-size:13px;font-weight:600}
-.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;width:100%;max-width:440px}
-.side div{background:#111;color:#fff;border-radius:16px;padding:14px}
-.side b{display:block;font-size:24px;font-weight:800;color:var(--y);line-height:1.1}
-.side span{font-size:13px;color:#cfcdc8}
-.how{display:grid;gap:10px;margin-top:26px}
-.how div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:#fff;border-radius:16px;padding:14px}
-.how b{width:44px;height:44px;border-radius:12px;background:#111;color:var(--y);display:grid;place-items:center;font-weight:800;font-size:18px}
-.how h3{font-size:16px;font-weight:800}.how p{margin:3px 0 0;color:var(--mut);font-size:14px}
-@media(min-width:900px){.vw{grid-template-columns:minmax(0,1fr) 380px minmax(0,1fr);align-items:center;gap:24px}.side{grid-template-columns:1fr;max-width:none}.side div{padding:22px}.side b{font-size:34px}.vw>.side:first-child{text-align:right}.how{grid-template-columns:repeat(4,minmax(0,1fr))}}
-</style>
-<section class="sec ab" id="about"><div class="w">
- <h2 style="text-align:center">Техника уже на складе в Алматы</h2><p class="lead" style="margin-left:auto;margin-right:auto;text-align:center">Мы не перекупщики из интернета: вся техника стоит на нашем складе. Посмотрите видео и приезжайте посмотреть вживую.</p>
- <div class="vw">
-  <div class="side"><div><b>10 лет</b><span>на рынке спецтехники</span></div><div><b>Склад</b><span>в Алматы, техника на месте</span></div></div>
-  <figure class="vid"><video id="iv" src="m/ibragim.mp4" poster="m/ibragim.jpg" playsinline preload="none"></video><button type="button" id="ivb" aria-label="Смотреть видео со звуком"><span><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></button><figcaption>Видео со склада, 40 секунд</figcaption></figure>
-  <div class="side"><div><b>100+</b><span>довольных клиентов по Казахстану</span></div><div><b>РК</b><span>доставка по всему Казахстану</span></div></div>
+<div style="background:var(--k)">
+ <div class="badges">
+  <div class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21V8l9-5 9 5v13"/><path d="M7 21v-8h10v8"/><path d="M7 17h10"/></svg><b>В наличии</b>своя техника на складе</div>
+  <div class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></svg><b>Видео</b>вашей машины до оплаты</div>
+  <div class="bd"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 6h13v10H1z"/><path d="M14 9h4l4 4v3h-8"/><circle cx="5" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><b>Доставка</b>по всему Казахстану</div>
  </div>
- <div class="how">
-  <div><b>1</b><div><h3>Заявка</h3><p>Пишете в WhatsApp или звоните: что нужно и для чего.</p></div></div>
-  <div><b>2</b><div><h3>Подбор и видео вашей машины</h3><p>Подбираем модель и снимаем видео именно той единицы, которую получите.</p></div></div>
-  <div><b>3</b><div><h3>Осмотр на складе</h3><p>Приезжаете в Алматы и смотрите технику вживую до оплаты.</p></div></div>
-  <div><b>4</b><div><h3>Доставка и гарантия</h3><p>Доставляем по Казахстану. Гарантия, сервис и запчасти.</p></div></div>
+ <div class="hcta">
+  <a class="btn by" href="#" data-wa="Здравствуйте! Хочу получить коммерческое предложение.">Получить коммерческое предложение</a>
+  <a class="btn bk" style="border:1.5px solid #444" href="#catalog">Смотреть каталог техники</a>
+ </div>
+ <div class="strip">
+  <div><b>10 лет</b>на рынке спецтехники</div>
+  <div><b>100+</b>довольных клиентов по РК</div>
+  <div><b>5–1000</b>кВт мощность генераторов</div>
+  <div><b>36</b>моделей в каталоге</div>
+ </div>
+</div>
+
+<section class="dark" id="catalog-intro"><div class="w">
+ <h2>Каталог техники</h2>
+ <p class="lead">В каталоге дизельные генераторы, оборудование для арматуры, техника для бетона, уплотнения грунта и насосы. В каждой карточке фото, характеристики и кнопка «Подробнее».</p>
+ <ul class="chk" id="clist"></ul>
+</div></section>
+
+<section class="cat" id="catalog"><div class="w">
+ <div class="chips" id="chips"></div>
+ <div id="groups"></div>
+</div></section>
+
+<section class="adv" id="adv"><div class="w">
+ <h2>Наши преимущества</h2>
+ <p class="lead">Вся техника стоит на нашем складе в Алматы. Мы снимаем видео именно той машины, которую вы получите, и сопровождаем после покупки.</p>
+ <div class="ag">
+  <div class="ai"><div class="p"><img src="g/06.webp" alt="" loading="lazy"><span>Свой склад <em>в Алматы</em></span></div><div class="d">Техника на месте, а не «под заказ из интернета». Приезжайте и смотрите вживую.</div></div>
+  <div class="ai"><div class="p"><img src="g/07.webp" alt="" loading="lazy"><span>Видео <em>до оплаты</em></span></div><div class="d">Снимаем запуск и работу вашей единицы, чтобы вы видели, что покупаете.</div></div>
+  <div class="ai"><div class="p"><img src="g/09.webp" alt="" loading="lazy"><span>Гарантия <em>и сервис</em></span></div><div class="d">Гарантия, обслуживание и запчасти после покупки.</div></div>
+  <div class="ai"><div class="p"><img src="g/08.webp" alt="" loading="lazy"><span>Доставка <em>по Казахстану</em></span></div><div class="d">Отправляем технику в любой город РК.</div></div>
  </div>
 </div></section>
 
-<style>
-.pk{background:#111;color:#fff}
-.pk .box{background:#1c1c1c;border-radius:22px;padding:20px;margin-top:22px;max-width:640px}
-.steps{display:flex;gap:6px;margin-bottom:16px}.steps i{flex:1;height:4px;border-radius:2px;background:#ffffff26}.steps i.on{background:var(--y)}
-.pk h3{font-size:20px;font-weight:800;margin-bottom:14px}
-.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.opt{min-height:56px;border-radius:14px;border:1.5px solid #ffffff2e;background:transparent;color:#fff;font-weight:600;font-size:15px;padding:8px 12px;text-align:left}
-.opt.on{border-color:var(--y);background:#ffc21a1a}
-.pk .nav2{display:flex;gap:10px;margin-top:16px}
-.pk .res{display:none}.pk .res.on{display:block}
-.pk .sum{background:#ffffff0f;border-radius:14px;padding:14px;font-size:15px;line-height:1.6;margin-bottom:14px}
-</style>
-<section class="sec pk" id="pick"><div class="w">
- <h2>Подбор генератора за 1 минуту</h2><p class="lead" style="color:#bdbbb6">Ответьте на 3 вопроса. Заявка откроется в WhatsApp уже заполненной, менеджер пришлёт подходящие модели и видео.</p>
- <div class="box">
-  <div class="steps" id="pst"></div>
-  <div id="pq"></div>
-  <div class="res" id="pres"><h3>Готово</h3><div class="sum" id="psum"></div><a class="btn wa" id="pwa" href="#" style="width:100%">Отправить в WhatsApp</a><button class="btn ln" type="button" id="prs" style="width:100%;margin-top:8px;background:transparent;color:#fff;border-color:#ffffff40">Начать заново</button></div>
-  <div class="nav2" id="pnav"><button class="btn ln" type="button" id="pbk" style="background:transparent;color:#fff;border-color:#ffffff40">Назад</button></div>
+<section class="srv" id="srv"><div class="w">
+ <h2>Наши услуги</h2>
+ <p class="big">Подбираем технику под вашу задачу: считаем мощность генератора, советуем станок под диаметр арматуры, подбираем каток или трамбовку под основание. Показываем технику на видео, принимаем на складе в Алматы, доставляем по всему Казахстану и обслуживаем после покупки.</p>
+ <div class="steps">
+  <div class="st"><b>1</b><div><h5>Заявка</h5><p>Пишете в WhatsApp или звоните: что нужно и для чего.</p></div></div>
+  <div class="st"><b>2</b><div><h5>Подбор и видео</h5><p>Подбираем модель и снимаем видео той единицы, которую получите.</p></div></div>
+  <div class="st"><b>3</b><div><h5>Осмотр на складе</h5><p>Приезжаете в Алматы и смотрите технику до оплаты.</p></div></div>
+  <div class="st"><b>4</b><div><h5>Доставка и гарантия</h5><p>Доставляем по Казахстану, даём гарантию и запчасти.</p></div></div>
+ </div>
+ <div class="pg">
+  <img src="g/01.webp" alt="" loading="lazy"><img src="g/10.webp" alt="" loading="lazy"><img src="g/02.webp" alt="" loading="lazy"><img src="g/04.webp" alt="" loading="lazy"><img src="g/11.webp" alt="" loading="lazy"><img src="g/03.webp" alt="" loading="lazy">
  </div>
 </div></section>
 
-<style>
-.cl{display:grid;gap:8px;margin-top:20px}
-.row{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:10px;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px}
-.row.on{border-color:#111}
-.row b{font-size:15px;font-weight:700;display:block}.row small{font-size:12px;color:var(--mut)}
-.qty{display:flex;align-items:center;gap:4px}
-.qty button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-weight:700}
-.qty span{min-width:22px;text-align:center;font-weight:800}
-.cres{position:sticky;bottom:84px;margin-top:16px;background:#111;color:#fff;border-radius:18px;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center}
-.cres b{font-size:28px;font-weight:800;color:var(--y);display:block;line-height:1}
-.cres small{font-size:12px;color:#bdbbb6}
-@media(min-width:900px){.cl{grid-template-columns:repeat(2,minmax(0,1fr))}.cres{bottom:16px}}
-</style>
-<section class="sec" id="calc"><div class="w">
- <h2>Калькулятор мощности</h2><p class="lead">Отметьте, что будет работать от генератора. Считаем так: сумма нагрузки, плюс пуск самого мощного мотора, плюс запас 25%.</p>
- <div class="cl" id="cl"></div>
- <div class="cres"><div><small>Нужен генератор от</small><b id="cv">0 кВт</b><small id="cn">Добавьте приборы</small></div><a class="btn" id="cwa" href="#">Подобрать</a></div>
- <p class="lead" style="font-size:13px">Расчёт ориентировочный: точную мощность проверит менеджер.</p>
+<section class="why" id="why"><div class="w">
+ <h2>Почему выбирают TehStroiAsia</h2>
+ <p class="lead">Мы 10 лет работаем со спецтехникой и строительным оборудованием. Продаём то, что стоит у нас на складе, и отвечаем за технику после покупки.</p>
+ <ul class="chk">
+  <li><span class="cm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><b>10 лет опыта</b><small>Знаем технику изнутри и подскажем, что подойдёт под ваш объект.</small></div></li>
+  <li><span class="cm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><b>100+ клиентов по Казахстану</b><small>Стройки, цеха, склады, магазины и частные дома.</small></div></li>
+  <li><span class="cm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><b>Генераторы от 5 до 1000 кВт</b><small>В кожухе для улицы и открытого исполнения для помещений.</small></div></li>
+  <li><span class="cm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span><div><b>Честный показ</b><small>Видео вашей машины до оплаты и осмотр на складе.</small></div></li>
+ </ul>
+ <div class="vid"><span class="cap">Видео со склада</span><video src="m/ibragim.mp4" poster="m/ibragim.jpg" controls playsinline preload="none"></video></div>
 </div></section>
-<div class="ag" id="agCalc" style="margin-bottom:40px"></div>
 
-<style>
-.fq{margin-top:20px;max-width:820px}
-.fq details{border-bottom:1.5px solid var(--line)}
-.fq summary{list-style:none;cursor:pointer;padding:18px 36px 18px 0;font-weight:700;font-size:16px;position:relative}
-.fq summary::-webkit-details-marker{display:none}
-.fq summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:26px;font-weight:400}
-.fq details[open] summary::after{content:"−"}
-.fq p{margin:0 0 18px;color:var(--mut)}
-</style>
-<section class="sec" style="background:var(--soft)"><div class="w"><h2>Частые вопросы</h2><div class="fq" id="fq"></div></div></section>
-</main>
-
-<style>
-.cv{padding:22px 0 30px}
-.ch{display:flex;align-items:center;gap:10px;margin-bottom:8px}
-.bk{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;display:grid;place-items:center;text-decoration:none;flex:none}
-.cv h1{font-size:clamp(28px,7.5vw,44px);font-weight:800}
-.cgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 10px;margin-top:20px}
-.pc{display:flex;flex-direction:column;border:0;background:none;padding:0;text-align:left}
-.pc .im{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:var(--soft)}
-.pc .im img{width:100%;height:100%;object-fit:cover}
-.pc h3{font-size:15px;font-weight:700;line-height:1.25;margin:9px 0 3px}
-.pc .sp{font-size:13px;color:var(--mut);line-height:1.35}
-@media(min-width:900px){.cgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 18px}}
-</style>
-<main id="catv" hidden>
- <section class="cv"><div class="w"><div class="ch"><a class="bk" href="#home" aria-label="На главную">←</a><span id="cvc" style="color:var(--mut);font-size:14px;font-weight:600"></span></div><h1 id="cvt"></h1><p class="lead" id="cvl"></p></div>
-  <div class="ag" id="agCat" style="margin-top:20px"></div>
-  <div class="w"><h2 style="font-size:24px;margin-top:40px">Вся техника раздела</h2><div class="cgrid" id="cgr"></div>
-   <div style="background:#111;color:#fff;border-radius:22px;padding:22px;margin-top:34px"><h2 style="font-size:24px">Не нашли нужное?</h2><p class="lead" style="color:#bdbbb6">Напишите, что нужно сделать: подберём технику со склада или привезём под заказ.</p><a class="btn wa js-wa" href="#" style="margin-top:14px;width:100%">Написать в WhatsApp</a></div>
+<section class="ct" id="contacts"><div class="w">
+ <div>
+  <h2>Контакты</h2>
+  <div class="ci">
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Склад в Алматы<small>Адрес уточняйте по телефону</small></span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span>Телефон и WhatsApp<small><a href="tel:+77021222365">+7 702 122 23 65</a></small></span></div>
+   <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Пн–Сб, 9:00–19:00<small>Ответим в WhatsApp быстрее всего</small></span></div>
   </div>
- </section>
-</main>
-
-<style>
-.cn{background:#111;color:#fff}
-.cng{display:grid;gap:12px;margin-top:22px}
-.cc{background:#1c1c1c;border-radius:18px;padding:18px;text-decoration:none;display:block}
-.cc small{color:#a9a7a2;font-size:13px}.cc b{display:block;font-size:20px;margin-top:4px}
-.ft{padding:26px 0;color:#8d8b86;font-size:13px;border-top:1px solid #ffffff1a;margin-top:40px}
-@media(min-width:900px){.cng{grid-template-columns:repeat(3,minmax(0,1fr))}}
-</style>
-<section class="sec cn" id="contacts"><div class="w">
- <h2>Свяжитесь с нами</h2><p class="lead" style="color:#bdbbb6">Быстрее всего в WhatsApp: пришлём видео техники и ответим на вопросы.</p>
- <div class="cng">
-  <a class="cc js-wa" href="#"><small>WhatsApp</small><b>Написать</b></a>
-  <a class="cc" href="tel:+77021222365"><small>Телефон</small><b>+7 702 122 23 65</b></a>
-  <div class="cc"><small>Склад</small><b>Алматы</b><small>Адрес уточняйте по телефону · Пн–Сб, 9:00–19:00</small></div>
  </div>
- <div class="ft">© ТехСтройАзия, Алматы. Новая техника со склада, доставка по Казахстану.</div>
+ <div class="btns">
+  <a class="btn bg2" href="#" data-wa="Здравствуйте! Пишу с сайта TehStroiAsia."><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Написать в WhatsApp</a>
+  <a class="btn by" href="tel:+77021222365">Позвонить: +7 702 122 23 65</a>
+ </div>
 </div></section>
+</main>
+<footer class="ft"><div class="w">© TehStroiAsia, Алматы. Генераторы и стройтехника со склада, доставка по Казахстану.</div></footer>
 
-<style>
-.fb{position:fixed;left:0;right:0;bottom:0;z-index:45;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px}
-.fb .btn{min-height:50px}
-@media(min-width:900px){.fb{left:auto;right:20px;bottom:20px;border:0;background:none;padding:0;grid-template-columns:auto auto}body{padding-bottom:0}}
-</style>
-<div class="fb"><a class="btn ln" href="tel:+77021222365" aria-label="Позвонить"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2Z"/></svg></a><a class="btn wa js-wa" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Написать в WhatsApp</a></div>
+<a class="fwa" href="#" data-wa="Здравствуйте! Пишу с сайта TehStroiAsia." aria-label="WhatsApp"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.4.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</span></a>
+<a class="fcall" href="tel:+77021222365"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Позвонить</a>
 
-<style>
-.sh{position:fixed;inset:0;z-index:60;background:#fff;overflow-y:auto;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);visibility:hidden}
-.sh.on{transform:none;visibility:visible}
-.shh{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 12px;background:#fffffff2;border-bottom:1px solid var(--line)}
-.shh button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:22px;flex:none}
-.shh span{font-weight:700;font-size:15px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
-.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--soft)}.gal::-webkit-scrollbar{display:none}
-.gal>*{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/5;max-height:72svh;object-fit:cover;width:100%}
-.dots{display:flex;justify-content:center;gap:6px;padding:10px}.dots i{width:7px;height:7px;border-radius:50%;background:#d0cec8}.dots i.on{background:#111}
-.sb{padding:4px 16px 120px;max-width:760px;margin:0 auto}
-.sb h1{font-size:26px;font-weight:800;line-height:1.15}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}.tags span{background:var(--soft);border-radius:8px;padding:5px 10px;font-size:13px;font-weight:600}
-.spec{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);margin:10px 0 0}
-.spec div{padding:11px 0;border-bottom:1px solid var(--line);font-size:15px}.spec div:nth-child(odd){color:var(--mut)}.spec div:nth-child(even){font-weight:700;text-align:right}
-.sb h2{font-size:20px;margin-top:26px}
-.sb ul{padding-left:20px;color:#333}.sb li{margin:6px 0}
-.sacts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:14px}
-@media(min-width:900px){.shw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1200px;margin:0 auto;gap:30px;padding:20px}.gal>*{max-height:none}.sb{padding:0 0 60px}}
-</style>
-<div class="sh" id="sh" role="dialog" aria-modal="true" aria-labelledby="sht"><div class="shh"><button type="button" id="shc" aria-label="Закрыть">←</button><span id="shn"></span></div><div class="shw"><div><div class="gal" id="sg"></div><div class="dots" id="sd"></div></div><div class="sb" id="sbd"></div></div></div>
+<div class="md" id="md" role="dialog" aria-modal="true">
+ <div class="mtop"><button onclick="back()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="m15 18-6-6 6-6"/></svg>Каталог</button><div class="sp"></div><a class="logo" style="font-size:16px"><img src="logo.jpg" alt="" style="width:30px;height:30px"><span>TehStroi<b>Asia</b></span></a></div>
+ <div class="gal" id="gal"></div><div class="dots" id="dots"></div>
+ <div class="mb" id="mb"></div>
+ <div class="mbar"><a class="btn by" id="mq" href="#">Получить КП</a><a class="btn bg2" id="mw" href="#">WhatsApp</a></div>
+</div>
 
 <script>
-{
-const WA='77021222365',wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
-const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const C={gen:['Дизельные генераторы','Генераторы','От 5 до 1000 кВт: в кожухе для улицы и открытые для помещения. Листайте, чтобы сравнить модели.','m/generator-gf3-100-c.webp'],arm:['Оборудование для арматуры','Арматура','Станки для резки, гибки, правки и накатки резьбы, ручные гибщики и резаки.','g/01.webp'],bet:['Техника для бетона','Бетон','Затирочные машины, нарезчики швов и глубинные вибраторы.','g/04.webp'],upl:['Уплотнение грунта','Грунт','Вибротрамбовки, виброплиты и катки для оснований под фундамент, плитку и дороги.','g/02.webp'],nas:['Насосы','Насосы','Дизельные мотопомпы для откачки воды на стройке и в хозяйстве.','m/motopompa-dizelnaya-c.webp']};
-const K=Object.keys(C);
-document.querySelectorAll('.js-wa').forEach(a=>a.href=wa('Здравствуйте! Интересует техника ТехСтройАзия, подскажите наличие.'));
-$('subn').innerHTML=`<a href="#home" data-k="home">Главная</a>`+K.map(k=>`<a href="#${k}" data-k="${k}">${C[k][1]}</a>`).join('')+`<a href="#pick" data-k="pick">Подбор</a><a href="#calc" data-k="calc">Калькулятор</a><a href="#contacts" data-k="contacts">Контакты</a>`;
-let D=[];
-const key=p=>p.sp.filter(([a])=>!/Модель|Производитель|Дата|Коэффициент/.test(a)).slice(0,4);
-function slide(p,i,n){const kw=p.c=='gen'&&p.kw?`<span class="kw">${p.kw} кВт</span>`:'';
- return `<article class="sl"><button class="ph" type="button" data-open="${esc(p.s)}" aria-label="Открыть: ${esc(p.t)}"><img src="${esc(p.cv)}" alt="${esc(p.t)}" loading="lazy" decoding="async"><span class="no">${i+1} / ${n}</span>${kw}${p.v?'<span class="vd">▶ Есть видео</span>':''}</button>
- <div class="bd"><h3>${esc(p.t)}</h3><dl>${key(p).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
- <div class="ac"><button class="btn ln" type="button" data-open="${esc(p.s)}">Подробнее</button><a class="btn wa" href="${wa('Здравствуйте! Интересует: '+p.t+'. Подскажите наличие и пришлите видео.')}">WhatsApp</a></div></div></article>`}
-function gallery(el,list){el.innerHTML=`<div class="agt">${list.map((p,i)=>slide(p,i,list.length)).join('')}</div><div class="agn"><div class="bar2"><i></i></div><b>1 / ${list.length}</b><div class="arr"><button type="button" data-d="-1" aria-label="Назад">‹</button><button type="button" data-d="1" aria-label="Вперёд">›</button></div></div>`;
- const t=el.querySelector('.agt'),bar=el.querySelector('.bar2 i'),num=el.querySelector('.agn b'),sl=[...t.children];
- const upd=()=>{const c=t.scrollLeft+t.clientWidth/2;let bi=0,bd=1e9;sl.forEach((s,i)=>{const d=Math.abs(s.offsetLeft+s.offsetWidth/2-c);if(d<bd){bd=d;bi=i}});sl.forEach((s,i)=>s.classList.toggle('cur',i==bi));num.textContent=(bi+1)+' / '+sl.length;bar.style.width=((bi+1)/sl.length*100)+'%';el.dataset.i=bi};
- t.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});upd();
- el.goto=i=>{const s=sl[Math.max(0,Math.min(sl.length-1,i))];t.scrollTo({left:s.offsetLeft-(t.clientWidth-s.offsetWidth)/2,behavior:'smooth'})};
- el.querySelector('.arr').onclick=e=>{const b=e.target.closest('button');if(b)el.goto((+el.dataset.i||0)+ +b.dataset.d)}}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b){e.preventDefault();location.hash=b.dataset.open}});
-const card=p=>`<button class="pc" type="button" data-open="${esc(p.s)}"><div class="im"><img src="${esc(p.cv)}" alt="${esc(p.t)}" loading="lazy" decoding="async"></div><h3>${esc(p.t)}</h3><div class="sp">${esc(key(p).slice(0,2).map(x=>x[1]).join(' · '))}</div></button>`;
-
-const PW=[['до 15 кВт',0],['20 кВт',16],['30 кВт',26],['50 кВт',36],['100 кВт',61],['150-250 кВт',121],['300-1000 кВт',301]];
-function initPW(G){$('pw').innerHTML=PW.map((x,i)=>`<button class="chip" type="button" data-i="${i}">${x[0]}</button>`).join('');
- $('pw').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=PW[+b.dataset.i];[...$('pw').children].forEach(c=>c.classList.toggle('on',c==b));const i=G.findIndex(p=>p.kw>=x[1]);
-  if(x[1]>=301||i<0){window.open(wa('Здравствуйте! Нужен дизельный генератор '+x[0]+'. Подберите варианты.'),'_blank');return}$('agGen').goto(i)}}
-
-function showCat(k){$('home').hidden=true;$('catv').hidden=false;const L=D.filter(p=>p.c==k).sort((a,b)=>(a.kw||0)-(b.kw||0));
- $('cvc').textContent='Раздел · '+L.length+' '+(L.length==1?'модель':L.length<5?'модели':'моделей');$('cvt').textContent=C[k][0];$('cvl').textContent=C[k][2];
- gallery($('agCat'),L);$('cgr').innerHTML=L.map(card).join('');scrollTo(0,0);document.title='TehStroiAsia'}
-function showHome(){$('catv').hidden=true;$('home').hidden=false;document.title='TehStroiAsia'}
-function navOn(k){[...$('subn').children].forEach(a=>a.classList.toggle('on',a.dataset.k==k))}
-let lastView='home';
-function route(){const h=location.hash.slice(1)||'home';const p=D.find(x=>x.s==h);
- if(p){openP(p);return}closeP();
- if(C[h]){if(lastView!=h)showCat(h);lastView=h;navOn(h);return}
- const wasCat=lastView!='home';if(wasCat)showHome();lastView='home';navOn(h);
- const el=h!='home'&&document.getElementById(h);if(el)setTimeout(()=>el.scrollIntoView(),wasCat?60:0);else if(wasCat||h=='home')scrollTo(0,0)}
-addEventListener('hashchange',route);
-
-let opened=false;
-function openP(p){const media=`<img src="${esc(p.cv)}" alt="${esc(p.t)}">`+(p.pt||[]).map(u=>`<img src="${esc(u)}" alt="${esc(p.t)}: характеристики" loading="lazy">`).join('')+(p.v?`<video src="m/${esc(p.s)}.mp4" poster="m/${esc(p.s)}-p.webp" controls muted playsinline preload="none"></video>`:'')+p.ph.map((u,i)=>`<img src="${esc(u)}" alt="${esc(p.t)}, фото ${i+2}" loading="lazy">`).join('');
- $('sg').innerHTML=media;$('sg').scrollLeft=0;const n=$('sg').children.length;$('sd').innerHTML=Array.from({length:n},(_,i)=>`<i${i?'':' class="on"'}></i>`).join('');
- $('shn').textContent=p.t;
- $('sbd').innerHTML=`<h1 id="sht">${esc(p.t)}</h1><div class="tags">${p.ch.map(c=>`<span>${esc(c)}</span>`).join('')}</div><p>${esc(p.l)}</p>
- <div class="sacts"><a class="btn wa" href="${wa('Здравствуйте! Интересует: '+p.t+'. Подскажите наличие и пришлите видео.')}">Написать в WhatsApp</a><a class="btn ln" href="tel:+77021222365">Звонок</a></div>
- ${p.sp.length?`<h2>Характеристики</h2><div class="spec">${p.sp.map(([a,b])=>`<div>${esc(a)}</div><div>${esc(b)}</div>`).join('')}</div>`:''}
- ${p.k.length?`<h2>Что важно знать</h2><ul>${p.k.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
- ${p.u.length?`<h2>Где применяют</h2><div class="tags">${p.u.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`:''}
- <h2>Похожая техника</h2><div class="cgrid">${D.filter(x=>x.c==p.c&&x.s!=p.s).slice(0,4).map(card).join('')}</div>`;
- $('sh').classList.add('on');$('sh').scrollTop=0;document.body.style.overflow='hidden';opened=true}
-function closeP(){if(!opened)return;opened=false;$('sh').classList.remove('on');document.body.style.overflow='';$('sg').querySelectorAll('video').forEach(v=>v.pause())}
-$('shc').onclick=()=>{history.length>1?history.back():(location.hash=lastView)};
-$('sg').addEventListener('scroll',()=>{const i=Math.round($('sg').scrollLeft/$('sg').clientWidth);[...$('sd').children].forEach((d,k)=>d.classList.toggle('on',k==i))},{passive:true});
-addEventListener('keydown',e=>{if(e.key=='Escape'&&opened)$('shc').click()});
-
-const Q=[['Где нужен генератор?',['Частный дом или дача','Магазин, кафе, офис','Стройплощадка','Производство, цех','Склад, АЗС, ферма','Другое']],['Как будет работать?',['Резерв, когда отключают свет','Постоянно, нет сети','Пока не знаю']],['Какая мощность?',['До 15 кВт','20-50 кВт','100 кВт','150-250 кВт','300-1000 кВт','Не знаю, подберите']]];
-let qa=[],qi=0;
-function q(){$('pst').innerHTML=[0,1,2].map(i=>`<i class="${i<=qi?'on':''}"></i>`).join('');const done=qi>=Q.length;$('pres').classList.toggle('on',done);$('pq').style.display=done?'none':'';$('pnav').style.display=done||qi==0?'none':'';
- if(done){$('psum').innerHTML=Q.map((x,i)=>`${esc(x[0])} <b>${esc(qa[i])}</b>`).join('<br>');$('pwa').href=wa(`Здравствуйте! Подберите генератор.\nОбъект: ${qa[0]}\nРежим: ${qa[1]}\nМощность: ${qa[2]}`);return}
- $('pq').innerHTML=`<h3>${Q[qi][0]}</h3><div class="opts">${Q[qi][1].map(o=>`<button class="opt${qa[qi]==o?' on':''}" type="button">${o}</button>`).join('')}</div>`}
-$('pq').onclick=e=>{const b=e.target.closest('.opt');if(!b)return;qa[qi]=b.textContent;qi++;q()};
-$('pbk').onclick=()=>{qi=Math.max(0,qi-1);q()};$('prs').onclick=()=>{qa=[];qi=0;q()};
-
-const CL=[['Освещение и розетки',0.5,1,'на комнату или зону'],['Холодильник',0.25,3,'пуск компрессора'],['Скважинный насос',1.1,3,'пуск в 3 раза больше'],['Кондиционер',1.5,2.5,'на 30-40 м²'],['Котёл отопления',0.2,1.5,'автоматика и насос'],['Водонагреватель',2,1,'бойлер'],['Электроплита',3,1,'одна плита'],['Компьютер, ТВ, кассы',0.3,1,'за единицу'],['Бетономешалка',0.8,3,'стройплощадка'],['Сварочный инвертор',5,1.2,'до 250 А'],['Компрессор',2.2,3,'пневмоинструмент'],['Станок для арматуры',3,3,'резка или гибка'],['Двигатель 380 В',7.5,3,'станок, вентилятор']];
-const cq=CL.map(()=>0);let lastR=-1;
-function calc(){$('cl').innerHTML=CL.map((x,i)=>`<div class="row${cq[i]?' on':''}"><div><b>${x[0]}</b><small>${x[1]} кВт · ${x[3]}</small></div><div class="qty"><button type="button" data-i="${i}" data-d="-1" aria-label="Меньше">−</button><span>${cq[i]}</span><button type="button" data-i="${i}" data-d="1" aria-label="Больше">+</button></div></div>`).join('');
- let s=0,mx=0;CL.forEach((x,i)=>{if(cq[i]){s+=x[1]*cq[i];mx=Math.max(mx,x[1]*(x[2]-1))}});const r=s?Math.ceil((s+mx)*1.25):0;
- $('cv').textContent=r+' кВт';$('cn').textContent=s?`Нагрузка ${s.toFixed(1)} кВт, пуск +${mx.toFixed(1)} кВт, запас 25%`:'Добавьте приборы';
- const items=CL.map((x,i)=>cq[i]?`${x[0]} × ${cq[i]}`:'').filter(Boolean).join(', ');
- $('cwa').href=wa(s?`Здравствуйте! Посчитал на сайте: нужен генератор от ${r} кВт. Оборудование: ${items}. Подберите модель.`:'Здравствуйте! Помогите подобрать мощность генератора.');
- if(r!==lastR){lastR=r;const G=D.filter(p=>p.c=='gen'&&p.kw&&p.kw>=r).sort((a,b)=>a.kw-b.kw).slice(0,6);if(r&&G.length)gallery($('agCalc'),G);else $('agCalc').innerHTML=''}}
-$('cl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;cq[i]=Math.max(0,Math.min(20,cq[i]+ +b.dataset.d));calc()};
-
-const F=[['Чем кВт отличается от кВА?','кВА это полная мощность, кВт это полезная. Для генераторов 1 кВА = 0,8 кВт. Например, 25 кВА = 20 кВт.'],['Какой запас мощности нужен?','Генератор не должен постоянно работать на пределе. Берите запас 20-30% и учитывайте пуск моторов: насосы и компрессоры при включении берут в 3 раза больше.'],['Кожух или открытое исполнение?','Шумозащитный кожух нужен для улицы и работы рядом с жильём. Открытое исполнение ставят в помещение или контейнер, его проще обслуживать.'],['Генератор запустится сам, когда отключат свет?','Да, если установлен блок АВР (автоматический ввод резерва). Наличие АВР для конкретной модели уточните у менеджера.'],['Можно посмотреть технику до покупки?','Да. Снимем видео именно вашей машины, а в Алматы можно приехать на склад и посмотреть вживую.'],['Доставляете в другие города?','Да, доставляем по всему Казахстану. Сроки зависят от города и габаритов, менеджер всё посчитает.']];
-$('fq').innerHTML=F.map(([a,b])=>`<details><summary>${esc(a)}</summary><p>${esc(b)}</p></details>`).join('');
-
-$('ivb').onclick=()=>{const v=$('iv');v.muted=false;v.controls=true;v.play().catch(()=>{});$('ivb').remove()};
-
-const HS=[["g/00.webp", "Дизельный генератор 200 кВт", "gen"], ["g/01.webp", "Станок гибки арматуры GW45", "stanok-gibki-gw45"], ["g/02.webp", "Вибротрамбовка Yisheng", "vibrotrambovka-yisheng"], ["g/03.webp", "Нарезчик швов QG500", "narezchik-shvov-qg500"], ["g/04.webp", "Затирочная машина двухроторная", "zatirochnaya-mashina"], ["g/05.webp", "Виброплита C90T", "viboplita-c90t"]];
-$('ss').innerHTML=HS.map((g,i)=>`<img src="${g[0]}" alt="${esc(g[1])}"${i?' loading="lazy"':' class="on"'}>`).join('');
-let hi=0;const hset=()=>{[...$('ss').children].forEach((im,k)=>im.classList.toggle('on',k==hi));$('cap').textContent=HS[hi][1]};hset();
-if(!matchMedia('(prefers-reduced-motion:reduce)').matches)setInterval(()=>{hi=(hi+1)%HS.length;hset()},4200);
-
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;
- $('cats').innerHTML=K.map(k=>`<a class="cat" href="#${k}"><img src="${C[k][3]}" alt="" loading="lazy"><span>${C[k][1]}<small>${D.filter(p=>p.c==k).length} ${D.filter(p=>p.c==k).length==1?'модель':'моделей'} · открыть</small></span></a>`).join('');
- const G=D.filter(p=>p.c=='gen').sort((a,b)=>a.kw-b.kw);gallery($('agGen'),G);initPW(G);
- $('others').innerHTML=K.filter(k=>k!='gen').map(k=>`<section class="sec" style="padding-bottom:10px"><div class="w sh2"><div><h2>${C[k][0]}</h2><p class="lead">${C[k][2]}</p></div><a class="all" href="#${k}">Все →</a></div><div class="ag" id="ag_${k}" style="margin-top:18px"></div></section>`).join('');
- K.filter(k=>k!='gen').forEach(k=>gallery($('ag_'+k),D.filter(p=>p.c==k)));
- q();calc();route()}).catch(()=>{$('agGen').innerHTML='<p class="w lead">Не удалось загрузить каталог. Обновите страницу или напишите в WhatsApp.</p>'});
+const PH='77021222365';
+const wa=t=>'https://wa.me/'+PH+'?text='+encodeURIComponent(t);
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const C={gen:['Дизельные генераторы','Генераторы','От 5 до 1000 кВт: в кожухе для улицы и открытые для помещения.'],arm:['Оборудование для арматуры','Арматура','Станки для резки, гибки, правки и накатки резьбы, ручные гибщики и резаки.'],bet:['Техника для бетона','Бетон','Затирочные машины, нарезчики швов и глубинные вибраторы.'],upl:['Уплотнение грунта','Грунт','Вибротрамбовки, виброплиты и катки для оснований под фундамент, плитку и дороги.'],nas:['Насосы','Насосы','Дизельные мотопомпы для откачки воды на стройке и в хозяйстве.']};
+const CK='<span class="cm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D=[],BY={};
+function tm(){document.getElementById('menu').classList.toggle('on')}
+function card(p){
+ const ch=(p.ch||[]).slice(0,3).map(x=>'<span>'+esc(x)+'</span>').join('');
+ return `<article class="card"><a class="im" href="#${p.s}"><img src="${p.cv||p.ph[0]}" alt="${esc(p.t)}" loading="lazy"><span class="lg"><img src="logo.jpg" alt=""><span>TehStroi<b>Asia</b></span></span>${p.kw?`<span class="pw">${p.kw} кВт</span>`:''}${p.v?'<span class="vd"><i></i>Есть видео</span>':''}</a>
+ <h4>${esc(p.t)}</h4><div class="ch">${ch}</div>
+ <div class="bt"><a class="btn by" href="#${p.s}">Подробнее</a><a class="btn bg" target="_blank" rel="noopener" href="${wa('Здравствуйте! Интересует: '+p.t+'. Пришлите, пожалуйста, видео и условия.')}">Написать в WhatsApp</a></div></article>`;
 }
+function render(){
+ const cats=Object.keys(C).filter(c=>D.some(p=>p.c===c));
+ document.getElementById('clist').innerHTML=cats.map(c=>`<li><a href="#cat-${c}">${CK}<div><b>${C[c][0]} <span class="n">· ${D.filter(p=>p.c===c).length}</span></b><small>${C[c][2]}</small></div></a></li>`).join('');
+ document.getElementById('chips').innerHTML=cats.map((c,i)=>`<a class="chip${i?'':' on'}" href="#cat-${c}" data-c="${c}">${C[c][1]}</a>`).join('');
+ document.getElementById('groups').innerHTML=cats.map(c=>`<div class="grp" id="cat-${c}"><h3>${C[c][0]}</h3><p class="gd">${C[c][2]}</p><div class="cards">${D.filter(p=>p.c===c).sort((a,b)=>(a.kw||0)-(b.kw||0)).map(card).join('')}</div></div>`).join('');
+ const chips=[...document.querySelectorAll('.chip')];
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){chips.forEach(x=>x.classList.toggle('on',x.dataset.c===e.target.id.slice(4)));const a=chips.find(x=>x.classList.contains('on'));a&&a.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'})}}),{rootMargin:'-45% 0px -50% 0px'});
+ document.querySelectorAll('.grp').forEach(g=>io.observe(g));
+}
+let lastY=0;
+function openP(p){
+ lastY=window.scrollY;
+ const media=(p.v?[`<video src="m/${p.s}.mp4" poster="${p.cv||p.ph[0]}" controls playsinline preload="none"></video>`]:[]).concat((p.ph||[]).map(x=>`<img src="${x}" alt="${esc(p.t)}">`)).concat((p.pt||[]).map(x=>`<img src="${x}" alt="${esc(p.t)}" style="object-fit:contain;background:#fff">`));
+ const g=document.getElementById('gal');g.innerHTML=media.join('');g.scrollLeft=0;
+ const dt=document.getElementById('dots');dt.innerHTML=media.length>1?media.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join(''):'';
+ g.onscroll=()=>{const i=Math.round(g.scrollLeft/g.clientWidth);[...dt.children].forEach((d,j)=>d.classList.toggle('on',i===j))};
+ document.getElementById('mb').innerHTML=`<h1>${esc(p.t)}</h1><div class="ch">${(p.ch||[]).map(x=>'<span>'+esc(x)+'</span>').join('')}</div><p class="ds">${esc(p.l||'')}</p>
+ ${(p.sp||[]).length?`<h3>Характеристики</h3><table class="spec">${p.sp.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join('')}</table>`:''}
+ ${(p.u||[]).length?`<h3>Где применяют</h3><div class="uses">${p.u.map(x=>'<span>'+esc(x)+'</span>').join('')}</div>`:''}
+ ${(p.k||[]).length?`<h3>На что обратить внимание</h3><ul class="tips">${p.k.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul>`:''}
+ <a class="btn bk back" href="#catalog" onclick="back();return false">Вернуться в каталог</a>`;
+ document.getElementById('mq').href=wa('Здравствуйте! Хочу коммерческое предложение на: '+p.t+'.');document.getElementById('mq').target='_blank';
+ document.getElementById('mw').href=wa('Здравствуйте! Интересует: '+p.t+'. Пришлите, пожалуйста, видео и условия.');document.getElementById('mw').target='_blank';
+ const m=document.getElementById('md');m.classList.add('on');m.scrollTop=0;document.body.style.overflow='hidden';
+ document.title=p.t+' · TehStroiAsia';
+}
+function closeM(){const m=document.getElementById('md');if(!m.classList.contains('on'))return;m.classList.remove('on');document.body.style.overflow='';m.querySelectorAll('video').forEach(v=>v.pause());document.title='TehStroiAsia'}
+function back(){if(history.state&&history.state.p){history.back()}else{closeM();history.replaceState(null,'','#catalog');window.scrollTo(0,lastY||document.getElementById('catalog').offsetTop)}}
+function route(){
+ const h=decodeURIComponent(location.hash.slice(1));
+ if(BY[h]){openP(BY[h]);return}
+ const wasOpen=document.getElementById('md').classList.contains('on');closeM();
+ if(wasOpen&&!h){window.scrollTo(0,lastY);return}
+ if(C[h]){const el=document.getElementById('cat-'+h);el&&setTimeout(()=>el.scrollIntoView(),30);return}
+ if(h==='contacts'||h.startsWith('cat-')||['catalog','adv','srv','why','top'].includes(h)){const el=document.getElementById(h);if(el){if(wasOpen)setTimeout(()=>el.scrollIntoView(),30)}else window.scrollTo(0,lastY)}
+}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const h=a.getAttribute('href').slice(1);if(BY[h]){e.preventDefault();history.pushState({p:h},'','#'+h);openP(BY[h])}});
+window.addEventListener('popstate',route);window.addEventListener('hashchange',route);
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;d.forEach(p=>BY[p.s]=p);render();if(location.hash)route()});
 </script>
 </body>
 </html>
