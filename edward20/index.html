@@ -6,70 +6,90 @@
 <title>Эдуарду 20 лет. Приглашение</title>
 <meta name="description" content="4 января в 17:00, ресторан Paradise. Открой и ответь, придёшь ли.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#d9e6f5">
+<meta name="theme-color" content="#7d0718">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Эдуарду 20 лет. Приглашаю тебя">
 <meta property="og:description" content="4 января в 17:00, ресторан Paradise. Открой и ответь, придёшь ли.">
 <meta property="og:url" content="https://nirvana749.github.io/edward20/">
-<meta property="og:image" content="https://nirvana749.github.io/edward20/og.png">
+<meta property="og:image" content="https://nirvana749.github.io/edward20/cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='11' y='14' width='10' height='18' rx='2' fill='%2312295c'/%3E%3Cpath d='M16 1c4 5 5 7 5 9a5 5 0 0 1-10 0c0-2 1-4 5-9z' fill='%23ffb020'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237d0718'/%3E%3Cellipse cx='16' cy='16' rx='6' ry='9' fill='none' stroke='%23ffe4de' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="prata-cyrillic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Prata;src:url(prata-cyrillic-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Prata;src:url(prata-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
 @font-face{font-family:Onest;src:url(onest-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Onest;src:url(onest-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
-:root{--sky:#d9e6f5;--ink:#12295c;--soft:#40557f;--flame:#ffb020}
+:root{--wine:#7d0718;--deep:#4e020d;--glow:#a80f24;--blush:#ffe4de}
 *{box-sizing:border-box;margin:0}
-body{background:var(--sky);color:var(--ink);font:400 18px/1.45 Onest,system-ui,sans-serif;-webkit-text-size-adjust:100%}
-main{min-height:100vh;min-height:100svh;max-width:440px;margin:auto;padding:max(20px,env(safe-area-inset-top)) 24px max(24px,env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:center;gap:clamp(16px,2.8svh,34px)}
-.cake{display:block;height:clamp(130px,24svh,270px);align-self:flex-start;margin-left:-6px;overflow:visible}
-.digit{fill:none;stroke:var(--ink);stroke-width:42;stroke-linejoin:round}
-.wick{stroke:var(--ink);stroke-width:5;stroke-linecap:round}
-.candle{cursor:pointer;-webkit-tap-highlight-color:transparent}
-.flame{fill:var(--flame);transform-box:fill-box;transform-origin:50% 100%;transition:transform .25s,opacity .25s;animation:sway 2.4s ease-in-out infinite alternate}
-.b .flame{animation-duration:3.1s}
-.out .flame{animation:none;transform:scale(.1);opacity:0}
-@keyframes sway{from{transform:rotate(-4deg) scaleY(.96)}to{transform:rotate(4deg) scaleY(1.04)}}
-h1{font-size:clamp(32px,9.4vw,42px);line-height:1.08;font-weight:700;letter-spacing:-.025em;text-wrap:balance}
-h1+p{margin-top:10px;color:var(--soft)}
-.when{font-size:clamp(19px,5.6vw,24px);line-height:1.25;font-weight:600;letter-spacing:-.01em}
-.where{margin-top:8px;text-wrap:balance}
-.maps{display:flex;gap:22px}
-.maps a{color:var(--ink);padding:10px 0;text-underline-offset:4px;text-decoration-thickness:1px}
-.rsvp{display:grid;gap:10px}
-.rsvp a{display:block;text-align:center;text-decoration:none;font-weight:600;padding:17px;border-radius:14px}
-.yes{background:var(--ink);color:#fff}
-.no{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
-.rsvp a:active{opacity:.8}
-a:focus-visible{outline:3px solid var(--flame);outline-offset:3px}
-.rsvp p{font-size:15px;color:var(--soft);text-align:center}
-@media (prefers-reduced-motion:reduce){.flame{animation:none}}
+html{scroll-snap-type:y mandatory;background:var(--wine);-webkit-text-size-adjust:100%}
+body{color:var(--blush);font:400 18px/1.5 Onest,system-ui,sans-serif}
+.bg{position:fixed;inset:0;height:100vh;height:100lvh;background:radial-gradient(90% 55% at 50% 34%,var(--glow),var(--wine) 55%,var(--deep))}
+#c{position:fixed;top:0;left:0;width:100%;height:100vh;height:100svh;opacity:0;transition:opacity .7s}
+.ready #c{opacity:1}
+.flat .bg::after{content:"20";position:absolute;top:9vh;left:0;right:0;text-align:center;font:min(56vw,36vh)/1.1 Prata,serif}
+main{position:relative}
+section{height:100vh;height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center;padding:0 24px max(34px,env(safe-area-inset-bottom))}
+h1,h2{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.015em;font-size:clamp(40px,min(14vw,9svh),84px)}
+h1{font-size:clamp(36px,min(12.2vw,9svh),84px);white-space:nowrap}
+section p{margin-top:14px;max-width:21em;text-wrap:balance}
+.big{font-size:22px}
+.cue{margin-top:clamp(22px,5svh,46px);display:grid;justify-items:center;gap:6px;font-size:16px;color:var(--blush);text-decoration:none;padding:8px 20px}
+.cue svg{animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{50%{transform:translateY(7px)}}
+.gap{height:clamp(50px,10svh,92px);flex:none}
+[hidden]{display:none!important}
+form,#done{width:100%;display:flex;flex-direction:column;align-items:center}
+input{width:100%;max-width:360px;margin-top:20px;padding:16px 22px;border:0;border-radius:99px;background:#3b0109;color:#fff;font:inherit;text-align:center;box-shadow:inset 0 0 0 1px #b3515b}
+input::placeholder{color:#e3a9a8}
+.btn{font:inherit;border:0;background:none;cursor:pointer;display:block;width:100%;max-width:360px;padding:17px 20px;border-radius:99px;font-weight:600;text-decoration:none;color:var(--blush);box-shadow:inset 0 0 0 1.5px var(--blush)}
+.btn.yes{background:var(--blush);color:var(--wine);margin-top:12px}
+.btn:disabled{opacity:.6}
+.btn.no{margin-top:12px}
+.btn.map{margin-top:26px;width:auto;padding-inline:34px}
+.btn:active{opacity:.8}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.cue svg{animation:none}#c{transition:none}}
 </style>
 </head>
 <body>
+<div class="bg"></div>
+<canvas id="c" role="img" aria-label="Фольгированные шары в форме числа 20"></canvas>
 <main>
-<svg class="cake" viewBox="0 -32 322 324" role="img" aria-label="Две свечи в форме числа 20">
-<g class="candle a"><path class="digit" d="M31 130C31 90 56 70 88 70C122 70 145 92 145 124C145 176 40 204 32 270H152"/><path class="wick" d="M88 50V32"/><path class="flame" d="M88-28C102-8 108 2 108 14A20 20 0 0 1 68 14C68 2 74-8 88-28Z"/><rect y="-32" x="8" width="156" height="324" fill="transparent"/></g>
-<g class="candle b"><ellipse class="digit" cx="242" cy="170" rx="54" ry="100"/><path class="wick" d="M242 50V32"/><path class="flame" d="M242-28C256-8 262 2 262 14A20 20 0 0 1 222 14C222 2 228-8 242-28Z"/><rect y="-32" x="168" width="154" height="324" fill="transparent"/></g>
-</svg>
-<div>
-<h1>Эдуарду исполняется 20&nbsp;лет</h1>
-<p>Приходи отметить вместе, буду рад тебя видеть.</p>
+<section>
+<h1>Мне двадцать</h1>
+<p>Приглашаю тебя отметить этот день вместе. Эдуард</p>
+<a class="cue" href="#when">Листай вниз<svg width="22" height="12" viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 2l9 8 9-8"/></svg></a>
+</section>
+<section id="when">
+<h2>4&nbsp;января</h2>
+<p class="big">Понедельник, в&nbsp;17:00</p>
+<p id="left"></p>
+<div class="gap"></div>
+</section>
+<section>
+<h2>Paradise</h2>
+<p>Ресторан на проспекте Достык,&nbsp;50, возле гостиницы «Казахстан»</p>
+<a class="btn map" href="https://2gis.kz/almaty/geo/70000001081320173" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+<div class="gap"></div>
+</section>
+<section>
+<form id="rsvp" novalidate>
+<h2>Придёшь?</h2>
+<p id="msg" role="status">Впиши имя и выбери ответ</p>
+<input id="name" aria-label="Имя и фамилия" placeholder="Имя и фамилия" maxlength="60" autocomplete="name" enterkeyhint="done">
+<button class="btn yes" value="yes">Да, я буду</button>
+<button class="btn no" value="no">Не смогу прийти</button>
+</form>
+<div id="done" role="status" hidden>
+<h2></h2>
+<p></p>
+<button class="btn map" id="again" type="button">Изменить ответ</button>
+<div class="gap"></div>
 </div>
-<div>
-<p class="when">Понедельник, 4&nbsp;января, в&nbsp;17:00</p>
-<p class="where">Ресторан Paradise, проспект Достык,&nbsp;50, возле гостиницы «Казахстан»</p>
-<p class="maps"><a href="https://2gis.kz/almaty/geo/70000001081320173" target="_blank" rel="noopener">Открыть в 2ГИС</a></p>
-</div>
-<div class="rsvp">
-<a class="yes" href="https://wa.me/77472007020?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%B4%D0%B0%2C%20%D1%8F%20%D0%B1%D1%83%D0%B4%D1%83">Да, я буду</a>
-<a class="no" href="https://wa.me/77472007020?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%BA%20%D1%81%D0%BE%D0%B6%D0%B0%D0%BB%D0%B5%D0%BD%D0%B8%D1%8E%2C%20%D1%8F%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D0%B3%D1%83">Не смогу прийти</a>
-<p>Откроется WhatsApp с готовым сообщением, останется отправить.</p>
-</div>
+</section>
 </main>
-<script>
-// Тап по свече задувает её, через пару секунд она загорается снова
-document.querySelectorAll('.candle').forEach(function(c){c.addEventListener('click',function(){c.classList.add('out');clearTimeout(c.t);c.t=setTimeout(function(){c.classList.remove('out')},2000)})});
-</script>
+<script src="scene.js" defer></script>
 </body>
 </html>
